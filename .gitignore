@@ -1,0 +1,62 @@
+# Rust community recommended .gitignore
+# Build and release artifacts
+/target/
+**/*.rs.bk
+
+# IDE and editor files
+/.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.out
+*.tmp
+
+# By-products of cargo
+Cargo.lock
+
+# Generated CSV and output files
+big.csv
+out-shards/
+big-part-*.csv
+*.csv.gz
+
+# Misc
+*.docx
+
+# Ignore node_modules if present
+node_modules/
+
+# Ignore Python virtualenvs if present
+venv/
+__pycache__/
+
+# Ignore coverage and test output
+coverage/
+*.profraw
+
+# Ignore binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# Ignore user-specific files
+*.local
+*.secret
+
+# Ignore backup files
+*~
+
+# Ignore other large or generated files
+*.parquet
+*.arrow
